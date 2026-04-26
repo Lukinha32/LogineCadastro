@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1c1f26;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    height: 100vh;
+}
+
+.container {
+    width: 400px;
+    padding: 40px;
+    background-color: #2a2f3a;
+    border-radius: 20px;
+}
+
+.campo-senha {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+label {
+    color: #bbbbbb;
+    font-size: 22px;
+}
+
+input {
+    padding: 12px;
+    border: none;
+    outline: none;
+    border-radius: 6px;
+
+    background-color: #3a3f4b;
+    color: white;
+}
+
+.botaodeentrada {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.botaodecadastro {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+button {
+    background-color: #3a3f4b;
+    color: white;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+span {
+    cursor: pointer;
+}
+
+.campo-cadastrais {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.campo-senhacadastrais {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#mensagem {
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 14px;
+    text-align: center;
+    display: none;
+} 
+
+.erro {
+    background-color: #2a0f0f;
+    color: #ff4d4d;
+    border: 1px solid #ff4d4d;
+}
+
+.sucesso {
+    background-color: #0f2a1a;
+    color: #4dff88;
+    border: 1px solid #4dff88;
+}
+
+.H1Logado {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif  ;
+    color: white;
+}
+
+
+
+
